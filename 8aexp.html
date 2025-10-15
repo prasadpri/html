@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Find Largest Number</title>
+</head>
+<body>
+  <h2>Find the Largest Number</h2>
+  <script>
+    // Get three numbers from the user
+    var num1 = Number(prompt("Enter first number:"));
+    var num2 = Number(prompt("Enter second number:"));
+    var num3 = Number(prompt("Enter third number:"));
+    // Check if all numbers are equal
+    if (num1 === num2 && num2 === num3) {
+      alert("EQUAL NUMBERS");
+      document.write("EQUAL NUMBERS");
+    } else {
+      // Find the largest number
+      var largest = num1;
+      if (num2 > largest) largest = num2;
+      if (num3 > largest) largest = num3;
+      alert(largest + " LARGER NUMBER");
+      document.write(largest + " LARGER NUMBER");
+    }
+  </script>
+</body>
+</html>
